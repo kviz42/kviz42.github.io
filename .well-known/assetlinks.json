@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.kviz42.trkaznanja",
+    "sha256_cert_fingerprints": ["57:1D:51:8A:FD:E9:FD:03:7E:DD:E0:81:C0:AD:E5:91:5D:4A:10:25:CF:D9:A0:3D:0D:A3:3C:12:E7:12:62:02"]
+  }
+}]
